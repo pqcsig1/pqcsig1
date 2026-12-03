@@ -12,7 +12,8 @@ Hi there 👋
 &nbsp;
 
 🌱 **What I'm up to**
-- Building the post knowledge work era, i.e. wisdom-tooling
-- Building the agentic stack, quantum security, and iterating tools/products/services 
+- Building tools for the post knowledge work era, i.e. wisdom-tooling
+- Contributing to the secure agentic stack, and iterating tools/products/services 
+- Focused on cryptography, quantum security 
 - DeEd project - on hold (decentralized education solution w/credential verification
    - Webmazer Project
