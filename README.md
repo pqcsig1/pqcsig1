@@ -7,6 +7,7 @@ Hi there 👋
 📃 **About me**
 
 
+
 - 💻 Security Focused Research Engineer - AI, Blockchain 
 - 👩🏽‍💻 Wisdom-tooling© AI autonomous powered work  
 - 😊 Open-source enthusiast
