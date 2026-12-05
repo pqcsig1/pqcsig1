@@ -1,19 +1,21 @@
-Hi there 👋 
+In physics, everything you can see, touch, weigh and measure combined, every star, planet, and person constitutes 5% of the universe. The other 95% is dark matter 
+and dark energy, which are utterly invisible to us...the real machinary is the part we can not perceive. The Agent economy is the dark matter economy. ~ Raoul Pal
 
-***note*** - See original repo with blockchain projects (recently updated). 👉 [pqcsig](https://github.com/PQCSig) 
+
+Hi there 👋 
 
 📃 **About me**
 
-- 👩🏽‍💻 Wisdom-tooling© AI-powered work 
-- 💻 Security Focused Research Engineer
-  
+
+- 💻 Security Focused Research Engineer - AI, Blockchain 
+- 👩🏽‍💻 Wisdom-tooling© AI autonomous powered work  
 - 😊 Open-source enthusiast
-- 📫 Blogging [at] nerissa.ai 
+- 📫 Reach me [at] nerissa.ai 
 &nbsp;
 
-🌱 **What I'm up to**
+🌱 **Projects**
 - Building tools for the post knowledge work era, i.e. wisdom-tooling
 - Contributing to the secure agentic stack, and iterating tools/products/services 
-- Focused on cryptography, quantum security 
+- Focused on cryptography, and post-quantum security on chain
 - DeEd project - on hold (decentralized education solution w/credential verification
    - Webmazer Project
