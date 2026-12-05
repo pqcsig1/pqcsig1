@@ -1,5 +1,5 @@
-In physics, everything you can see, touch, weigh and measure combined, every star, planet, and person constitutes 5% of the universe. The other 95% is dark matter 
-and dark energy, which are utterly invisible to us...the real machinary is the part we can not perceive. The Agent economy is the dark matter economy. ~ Raoul Pal
+In physics, everything you can see, touch, weigh, and measure combined- every star, planet, and person constitutes 5% of the universe. The other 95% is dark matter 
+and dark energy, which are utterly invisible to us...the real machinery is the part we can not perceive. The Agent economy is the dark matter economy. ~ Raoul Pal
 
 
 Hi there 👋 
