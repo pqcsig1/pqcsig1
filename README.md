@@ -6,7 +6,7 @@ Hi there 👋
 
 📃 **About me**
 
-
+***note*** - See original repo with blockchain projects (pending more updates). 👉 [pqcsig](https://github.com/PQCSig) 
 
 - 💻 Security Focused Research Engineer - AI, Blockchain 
 - 👩🏽‍💻 Wisdom-tooling© AI autonomous powered work  
