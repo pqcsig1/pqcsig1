@@ -8,7 +8,7 @@ Hi there 👋
 ***note*** - See original repo with blockchain projects (pending more updates). 👉 [pqcsig](https://github.com/PQCSig) 
 
 - 💻 Security Focused Research Engineer - AI, Blockchain 
-- 👩🏽‍💻 Wisdom-tooling© agentic AI powered-work  
+- 👩🏽‍💻 Wisdom-tooling© agentic AI powered-work, (open source coming soon) 👉 [pqcsig](https://github.com/PQCSig) 
 - 😊 Open-source enthusiast
 - 📫 Reach me [at] nerissa.ai 
 &nbsp;
