@@ -14,7 +14,7 @@
 >
 > — Raoul Pal
 
-> If the Agent Economy is poised to become the dark matter economy it would be best to ensure Blockchain is the dark energy, the internet's trustless layer.
+> If the Agent Economy is poised to become the dark matter economy, let's ensure Blockchain is the dark energy, the internet's trustless layer.
 >
 > — Nerissa K.A.
 
