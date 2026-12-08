@@ -1,17 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="pqcsig1: the agent economy is dark matter. Secure-by-design research where AI meets blockchain — instruments for the invisible 95 percent">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="pqcsig1: the agent economy is dark matter. Orbital diagram of machine-to-machine payments: agent request, 402 payment required, X-PAYMENT signed, facilitator verifies, settles on-chain to the trustless layer">
   <defs>
     <linearGradient id="void" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#04060B"/>
       <stop offset="1" stop-color="#0B1830"/>
     </linearGradient>
-    <radialGradient id="lensGlow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#2775CA" stop-opacity="0.26"/>
-      <stop offset="0.65" stop-color="#2775CA" stop-opacity="0.10"/>
+    <radialGradient id="orbitGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2775CA" stop-opacity="0.22"/>
+      <stop offset="0.65" stop-color="#2775CA" stop-opacity="0.08"/>
       <stop offset="1" stop-color="#2775CA" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#EAF2FB" stop-opacity="0.85"/>
-      <stop offset="1" stop-color="#EAF2FB" stop-opacity="0"/>
+      <stop offset="0" stop-color="#F5A524" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#F5A524" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#F5A524" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
@@ -46,8 +47,8 @@
       <text x="589" y="297" text-anchor="middle" fill="#EAF2FB">OPEN SOURCE</text>
     </g>
 
-    <!-- right column: the secure lens over dark matter -->
-    <circle cx="905" cy="200" r="170" fill="url(#lensGlow)"/>
+    <!-- right column: the orbit of how it works -->
+    <circle cx="905" cy="200" r="170" fill="url(#orbitGlow)"/>
 
     <!-- the dim field: the invisible 95% -->
     <g>
@@ -80,61 +81,53 @@
       </circle>
     </g>
 
-    <!-- the lens: defense in depth, drawn as an instrument dial -->
+    <!-- the orbit -->
     <g transform="translate(905,200)" fill="none">
-      <circle r="150" stroke="#2775CA" stroke-opacity="0.28" stroke-width="1"/>
-      <circle r="150" stroke="#2775CA" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="3 12">
+      <circle r="130" stroke="#2775CA" stroke-opacity="0.30" stroke-width="1"/>
+      <circle r="145" stroke="#2775CA" stroke-opacity="0.30" stroke-width="1.5" stroke-dasharray="3 12">
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="80s" repeatCount="indefinite"/>
       </circle>
-      <circle r="132" stroke="#2775CA" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="1 9"/>
-      <circle r="115" stroke="#2775CA" stroke-opacity="0.20" stroke-width="1"/>
-      <circle r="80" stroke="#2775CA" stroke-opacity="0.14" stroke-width="1"/>
+      <circle r="145" stroke="#2775CA" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="1 9"/>
     </g>
 
-    <!-- agent nodes -->
-    <circle cx="785" cy="150" r="4.5" fill="#0E1C30" stroke="#2E4468" stroke-width="1.2"/>
-    <circle cx="1030" cy="135" r="4.5" fill="#0E1C30" stroke="#2E4468" stroke-width="1.2"/>
-    <circle cx="800" cy="268" r="4.5" fill="#0E1C30" stroke="#2E4468" stroke-width="1.2"/>
-    <circle cx="1085" cy="205" r="5" fill="#1A1706" stroke="#F5A524" stroke-width="1.4"/>
-    <text x="1085" y="190" text-anchor="middle" font-size="9" fill="#F5A524">AGENT</text>
-    <text x="1085" y="222" text-anchor="middle" font-size="8" fill="#7FA0BF">wallet</text>
+    <!-- the trustless layer: the gravitational core -->
+    <circle cx="905" cy="200" r="34" fill="url(#coreGlow)"/>
+    <circle cx="905" cy="200" r="14" fill="#1A1706" stroke="#F5A524" stroke-width="1.5"/>
+    <text x="905" y="204" text-anchor="middle" font-size="8" fill="#F5A524">USDC</text>
+    <text x="905" y="244" text-anchor="middle" font-size="9" fill="#7FA0BF">the trustless layer</text>
 
-    <!-- the handshake: AI (blue) meets blockchain (amber) -->
-    <circle cx="955" cy="265" r="6.5" fill="#0E1C30" stroke="#F5A524" stroke-width="1.4"/>
-    <circle cx="955" cy="265" r="3" fill="#0E1C30" stroke="#2775CA" stroke-width="1.4"/>
-    <text x="955" y="292" text-anchor="middle" font-size="9" fill="#F5A524">settles on-chain</text>
+    <!-- cycle steps on the orbit -->
+    <circle cx="905" cy="70" r="5" fill="#0E1C30" stroke="#9CC7F0" stroke-width="1.4"/>
+    <text x="905" y="52" text-anchor="middle" font-size="10" fill="#9FB3C8">agent request</text>
 
-    <!-- revealed flows -->
-    <path d="M785,150 Q905,85 1030,135" fill="none" stroke="#2775CA" stroke-opacity="0.5" stroke-width="1.5"/>
-    <path d="M800,268 Q905,330 955,265" fill="none" stroke="#2775CA" stroke-opacity="0.5" stroke-width="1.5"/>
-    <path d="M955,265 Q1035,285 1085,205" fill="none" stroke="#F5A524" stroke-opacity="0.75" stroke-width="2"/>
+    <circle cx="1035" cy="200" r="5" fill="#1A1706" stroke="#F5A524" stroke-width="1.4"/>
+    <text x="1050" y="204" font-size="10" fill="#F5A524">402 &#183; payment required</text>
 
+    <circle cx="905" cy="330" r="5" fill="#0E1C30" stroke="#9CC7F0" stroke-width="1.4"/>
+    <text x="905" y="352" text-anchor="middle" font-size="10" fill="#9FB3C8">X-PAYMENT signed</text>
+
+    <circle cx="775" cy="200" r="5" fill="#0E1C30" stroke="#9CC7F0" stroke-width="1.4"/>
+    <text x="760" y="204" text-anchor="end" font-size="10" fill="#9FB3C8">facilitator verifies</text>
+
+    <!-- settlement spoke into the core -->
+    <path d="M775,200 L877,200" stroke="#F5A524" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <text x="826" y="188" text-anchor="middle" font-size="8" fill="#F5A524">settles</text>
+    <circle r="3" fill="#F5A524">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="2.2s" repeatCount="indefinite"/>
+      <animateMotion path="M775,200 L877,200" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- the pulse tracing the cycle: request -> 402 -> signed -> verified -> settled -->
     <circle r="3" fill="#9CC7F0">
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="3.6s" repeatCount="indefinite"/>
-      <animateMotion path="M785,150 Q905,85 1030,135" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;1;1;0.2" dur="9s" repeatCount="indefinite"/>
+      <animateMotion path="M905,70 A130,130 0 0 1 1035,200 A130,130 0 0 1 905,330 A130,130 0 0 1 775,200 A130,130 0 0 1 905,70" dur="9s" repeatCount="indefinite"/>
     </circle>
     <circle r="3" fill="#9CC7F0">
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="4.2s" begin="0.6s" repeatCount="indefinite"/>
-      <animateMotion path="M800,268 Q905,330 955,265" dur="4.2s" begin="0.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;1;1;0.2" dur="9s" begin="4.5s" repeatCount="indefinite"/>
+      <animateMotion path="M905,70 A130,130 0 0 1 1035,200 A130,130 0 0 1 905,330 A130,130 0 0 1 775,200 A130,130 0 0 1 905,70" dur="9s" begin="4.5s" repeatCount="indefinite"/>
     </circle>
-    <g>
-      <circle r="9" fill="#F5A524" opacity="0.22">
-        <animateMotion path="M955,265 Q1035,285 1085,205" dur="2.4s" repeatCount="indefinite"/>
-      </circle>
-      <circle r="4" fill="#F5A524">
-        <animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.15;0.85;1" dur="2.4s" repeatCount="indefinite"/>
-        <animateMotion path="M955,265 Q1035,285 1085,205" dur="2.4s" repeatCount="indefinite"/>
-      </circle>
-    </g>
 
-    <text x="905" y="112" text-anchor="middle" font-size="10" fill="#7FA0BF">agent-to-agent</text>
-    <text x="1015" y="246" text-anchor="middle" font-size="10" fill="#F5A524">on-chain · USDC</text>
-
-    <!-- the bright 5%: the verified transaction humans can trust -->
-    <circle cx="890" cy="195" r="8" fill="url(#coreGlow)"/>
-    <circle cx="890" cy="195" r="2.5" fill="#EAF2FB"/>
-
-    <text x="905" y="364" text-anchor="middle" font-size="10" fill="#5F7A99">secure by design · fail-closed · audited</text>
+    <text x="905" y="368" text-anchor="middle" font-size="10" fill="#5F7A99">secure by design &#183; fail-closed &#183; audited</text>
     <text x="905" y="392" text-anchor="middle" font-size="10" fill="#5F7A99">the invisible 95% &#183; machine-to-machine value transfer</text>
   </g>
 </svg>
