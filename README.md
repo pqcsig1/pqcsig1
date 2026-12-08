@@ -1,6 +1,6 @@
 In physics, everything you can see, touch, weigh, and measure combined- every star, planet, and person constitutes 5% of the universe. The other 95% is dark matter and dark energy, which are utterly invisible to us... we are the bright little 5%, and the real machinery is what we cannot perceive. The Agent Economy is the dark matter economy. ~ Raoul Pal 
 
-If the Agent Economy is poised to become the dark matter economy, it would be best to ensure Blockchain is the the dark energy, the internet's trustless layer. ~ Nerissa K.A 
+If the Agent Economy is poised to become the dark matter economy it would be best to ensure Blockchain is the the dark energy, the internet's trustless layer. ~ Nerissa K.A 
 
 
 Hi there 👋 
