@@ -1,4 +1,7 @@
-![pqcsig1 — secure-by-design research where AI meets blockchain](assets/profile-banner.svg)
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/profile-banner-mobile.svg" />
+  <img src="assets/profile-banner.svg" alt="pqcsig1 — secure-by-design research where AI meets blockchain" />
+</picture>
 
 <h1 align="center">Hi there 👋</h1>
 
@@ -8,7 +11,7 @@
   <img src="https://img.shields.io/badge/open-source%20enthusiast-0F2138?style=flat-square" alt="open-source enthusiast" />
 </p>
 
-## The dark matter economy
+## The agent economy
 
 > In physics, everything you can see, touch, weigh, and measure combined — every star, planet, and person constitutes 5% of the universe. The other 95% is dark matter and dark energy, which are utterly invisible to us... we are the bright little 5%, and the real machinery is what we cannot perceive. The Agent Economy is the dark matter economy.
 >

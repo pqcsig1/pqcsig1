@@ -35,16 +35,16 @@
 
     <!-- pillar chips: all the repos, one stack -->
     <g font-size="13">
-      <rect x="64" y="278" width="99" height="28" rx="14" fill="#1A1706" stroke="#F5A524"/>
+      <rect x="64" y="278" width="101" height="28" rx="14" fill="#1A1706" stroke="#F5A524"/>
       <text x="114" y="297" text-anchor="middle" fill="#F5A524">SAC AGENT</text>
-      <rect x="177" y="278" width="139" height="28" rx="14" fill="#0F2138" stroke="#23405F"/>
-      <text x="246" y="297" text-anchor="middle" fill="#EAF2FB">WISDOM-TOOLING</text>
-      <rect x="330" y="278" width="115" height="28" rx="14" fill="#0F2138" stroke="#23405F"/>
-      <text x="388" y="297" text-anchor="middle" fill="#EAF2FB">PQ SECURITY</text>
-      <rect x="459" y="278" width="58" height="28" rx="14" fill="#0F2138" stroke="#23405F"/>
-      <text x="488" y="297" text-anchor="middle" fill="#EAF2FB">DeEd</text>
-      <rect x="531" y="278" width="115" height="28" rx="14" fill="#0F2138" stroke="#23405F"/>
-      <text x="589" y="297" text-anchor="middle" fill="#EAF2FB">OPEN SOURCE</text>
+      <rect x="175" y="278" width="85" height="28" rx="14" fill="#0F2138" stroke="#23405F"/>
+      <text x="217" y="297" text-anchor="middle" fill="#EAF2FB">AGENTIC</text>
+      <rect x="270" y="278" width="117" height="28" rx="14" fill="#0F2138" stroke="#23405F"/>
+      <text x="328" y="297" text-anchor="middle" fill="#EAF2FB">PQ SECURITY</text>
+      <rect x="397" y="278" width="109" height="28" rx="14" fill="#0F2138" stroke="#23405F"/>
+      <text x="451" y="297" text-anchor="middle" fill="#EAF2FB">BLOCKCHAIN</text>
+      <rect x="516" y="278" width="117" height="28" rx="14" fill="#0F2138" stroke="#23405F"/>
+      <text x="574" y="297" text-anchor="middle" fill="#EAF2FB">OPEN SOURCE</text>
     </g>
 
     <!-- right column: the orbit of how it works -->
