@@ -31,7 +31,7 @@
     <text x="62" y="194" font-size="30" font-weight="700" fill="#EAF2FB">is dark matter.</text>
 
     <text x="64" y="228" font-size="13" fill="#9FB3C8">Instruments for the invisible 95%: secure agentic infrastructure,</text>
-    <text x="64" y="248" font-size="13" fill="#9FB3C8">wisdom-tooling, and post-quantum security on-chain.</text>
+    <text x="64" y="248" font-size="13" fill="#9FB3C8">blockchain, and post-quantum AI security on-chain.</text>
 
     <!-- pillar chips: all the repos, one stack -->
     <g font-size="13">
@@ -40,9 +40,9 @@
       <rect x="175" y="278" width="85" height="28" rx="14" fill="#0F2138" stroke="#23405F"/>
       <text x="217" y="297" text-anchor="middle" fill="#EAF2FB">AGENTIC</text>
       <rect x="270" y="278" width="117" height="28" rx="14" fill="#0F2138" stroke="#23405F"/>
-      <text x="328" y="297" text-anchor="middle" fill="#EAF2FB">PQ SECURITY</text>
+      <text x="328" y="297" text-anchor="middle" fill="#EAF2FB">PQAI SECURITY</text>
       <rect x="397" y="278" width="109" height="28" rx="14" fill="#0F2138" stroke="#23405F"/>
-      <text x="451" y="297" text-anchor="middle" fill="#EAF2FB">BLOCKCHAIN</text>
+      <text x="451" y="297" text-anchor="middle" fill="#EAF2FB">DECENTRALIZED</text>
       <rect x="516" y="278" width="117" height="28" rx="14" fill="#0F2138" stroke="#23405F"/>
       <text x="574" y="297" text-anchor="middle" fill="#EAF2FB">OPEN SOURCE</text>
     </g>
