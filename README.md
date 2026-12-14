@@ -31,7 +31,7 @@
 
 <ul>
   <li>💻 Security Focused Research Engineer · AI, Blockchain</li>
-  <li>👩🏽‍💻 Wisdom-tooling© agentic AI powered-work (open source coming soon) 👉 <a href="https://github.com/PQCSig">pqcsig</a></li>
+  <li>👩🏽‍💻 Securing the agentic stack 
   <li>😊 Open-source enthusiast</li>
   <li>📫 Reach me [at] <a href="https://nerissa.ai">nerissa.ai</a></li>
 </ul>
@@ -42,9 +42,9 @@
 <h3>🌱 Projects</h3>
 
 <ul>
-  <li>Building tools for the post knowledge work era, i.e. wisdom-tooling</li>
+  <li>Building tools for the post knowledge work era, i.e. wisdom-tooling(open source coming soon) 👉 <a href="https://github.com/PQCSig">pqcsig</a></li>
   <li>Contributing to the secure agentic stack, and iterating tools/products/services</li>
-  <li>Focused on cryptography, and post-quantum security on chain</li>
+  <li>Focused on post-quantum and post-AI security (PQAI)</li>
   <li>DeEd project — on hold (decentralized education solution w/ credential verification)
     <ul>
       <li>Webmazer Project</li>
