@@ -11,19 +11,19 @@
   <img src="https://img.shields.io/badge/open-source%20enthusiast-0F2138?style=flat-square" alt="open-source enthusiast" />
 </p>
 
-## The agent economy
+## The blockchain agent economy
 
 > In physics, everything you can see, touch, weigh, and measure combined — every star, planet, and person constitutes 5% of the universe. The other 95% is dark matter and dark energy, which are utterly invisible to us... we are the bright little 5%, and the real machinery is what we cannot perceive. The Agent Economy is the dark matter economy.
 >
 > — Raoul Pal
 
-> If the Agent Economy is poised to become the dark matter economy, let's ensure Blockchain is the dark energy, the internet's trustless layer.
+> If the Agent Economy is the dark matter economy, blockchain is the dark energy, the internet's trustless layer.
 >
 > — Nerissa K.A.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top"> 
 
 <h3>📃 About me</h3>
 
@@ -42,7 +42,7 @@
 <h3>🌱 Projects</h3>
 
 <ul>
-  <li>Building tools for the post knowledge work era, i.e. wisdom-tooling(open source coming soon) 👉 <a href="https://github.com/PQCSig">pqcsig</a></li>
+  <li>Building secure by design smart contracts  👉 <a href="https://github.com/PQCSig">pqcsig</a></li>
   <li>Contributing to the secure agentic stack, and iterating tools/products/services</li>
   <li>Focused on post-quantum and post-AI security (PQAI)</li>
   <li>DeEd project — on hold (decentralized education solution w/ credential verification)
