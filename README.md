@@ -11,7 +11,6 @@
   <img src="https://img.shields.io/badge/open-source%20enthusiast-0F2138?style=flat-square" alt="open-source enthusiast" />
 </p>
 
-## The blockchain agent economy
 
 <table>
 <tr>
@@ -34,7 +33,7 @@
 <h3>🌱 Projects</h3>
 
 <ul>
-  <li>Building secure by design smart contracts  👉 <a href="https://github.com/PQCSig">pqcsig</a></li>
+  <li>Building secure by design smart contracts 
   <li>Contributing to the secure agentic stack, and iterating tools/products/services</li>
   <li>Focused on post-quantum and post-AI security (PQAI)</li>
   <li>DeEd project — on hold (decentralized education solution w/ credential verification)
